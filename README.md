@@ -3,7 +3,7 @@
 **5-axis CNC programmer · CAD/CAM designer · builder of AI tools for manufacturing.**
 From G-code to LLMs: I program and run 5-axis CNC machines to ±0.05 mm, and I build the software that connects the machine on the floor with the decisions made on screen.
 
-📍 Toronto, Canada · 🟢 Open to new roles · 🌐 **[yurihtal.github.io](https://yurihtal.github.io)**
+📍 Toronto, Canada · 🟢 Open to IT / DevOps roles · 🌐 **[yurihtal.github.io](https://yurihtal.github.io)**
 
 ---
 
@@ -35,7 +35,8 @@ From G-code to LLMs: I program and run 5-axis CNC machines to ±0.05 mm, and I b
 ---
 
 #### 🔭 Right now
-- Looking for a **CNC programming / CAD-CAM role** where software skills are a bonus
+- Working full-time as a **CNC Laser Operator**
+- Building skills in **Networking, Security, DevOps, and Linux & Cloud Administration**
 - Adding Google Calendar sync to Life Planner
 - Exploring machine learning on machining process data
 
