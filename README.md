@@ -1,7 +1,7 @@
 ### Hi, I'm Yuri 👋
 
 **5-axis CNC Programmer · CAD/CAM Designer · Builder of AI tools for Project Management and Real World Use Cases.**
-From G-code to LLMs: I program and run 5-axis CNC machines to ±0.05 mm, and I build the software that connects the machine on the floor with the decisions made on screen.
+From G-code to LLMs: I program and run 5-axis CNC machines to ±0.05 mm, and I build the AI integrated software to manage projects and other real use cases.
 
 📍 Toronto, Canada · 🟢 Open to IT / DevOps roles · 🌐 **[yurihtal.github.io](https://yurihtal.github.io)**
 
