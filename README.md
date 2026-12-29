@@ -40,7 +40,7 @@ From G-code to LLMs: I program and run 5-axis CNC machines to ±0.2 mm, and I bu
 ---
 
 #### 🔭 Right now
-- **Laser Operator at Rolark Stainless Steel** (since December 2026)
+- Looking for my first **IT support, systems administration or DevOps** role
 - Building skills in **Networking, Security, DevOps, and Linux & Cloud Administration**
 - Building Devops Learning Software, Homelab Guide Software, IT Courses Software and more applications with AI integration and all include Devops incorporated in the builds
 - Studying Devops & Cloud Architecture at Metro College Institute of Technology. 
