@@ -11,6 +11,10 @@ From G-code to LLMs: I program and run 5-axis CNC machines to ±0.05 mm, and I b
 
 | Project | What it is | Link |
 |---|---|---|
+| **JARVIS 2.0** | AI command center for the desktop: every task, contact, plan and AI provider on one screen, with an emergency stop. Tauri · React · Python · FastAPI. | [Showcase](https://github.com/YurihTal/jarvis-showcase) |
+| **DevOps Cert Prep** | Study app for AWS, Kubernetes and Terraform exams, with auto-graded labs on real clusters. Electron · TypeScript · SQLite · kind. | [Showcase](https://github.com/YurihTal/devops-cert-prep-showcase) |
+| **Runlevel** | Private learning platform for IT, DevOps and software, with terminal labs, outage drills and an AI tutor that runs at home. Node.js · SQLite · Pyodide · Ollama. | [Showcase](https://github.com/YurihTal/runlevel-showcase) |
+| **Money Planner** | Household budgeting and planning for couples, where each person keeps control of what they share. React · TypeScript · Fastify · PostgreSQL. | [Showcase](https://github.com/YurihTal/money-planner-showcase) |
 | **ECHO** | Local-first AI desktop assistant: LLM router (Claude → Groq → Ollama), MCP tool use with approval gates, on-device voice, RAG search, prompt-injection defence. Tauri · React · Python/FastAPI. | [Case study](https://yurihtal.github.io/echo/) · [Screens](https://github.com/YurihTal/echo-showcase) |
 | **AXIOM** | Self-hosted multi-agent AI platform: seven role-based agents, cross-model code review (Claude · Ollama · GPT-4o-mini), job queue, approve-before-merge workflow. Next.js · PostgreSQL · pg-boss. | [Overview](https://yurihtal.github.io/#software) |
 | **Life Planner** | Local-first desktop planner: goal-to-time-block planning, adaptive duration estimates, behavioural habit engine, sync-ready SQLite (hybrid logical clocks). Electron · React. | [Showcase](https://github.com/YurihTal/life-planner-showcase) |
@@ -28,6 +32,7 @@ From G-code to LLMs: I program and run 5-axis CNC machines to ±0.05 mm, and I b
 #### 💻 In the editor
 - **Languages:** Python · TypeScript · JavaScript · Rust
 - **Front end & desktop:** React · Next.js · Tauri · Electron
+- **DevOps:** Linux · Docker · Kubernetes (kind) · Terraform labs · GitHub Actions
 - **Back end & data:** FastAPI · Node · PostgreSQL · SQLite · Prisma
 - **AI:** Claude · OpenAI · Groq · Ollama · MCP · RAG · local speech (Whisper)
 - **How I work:** Linux, ADRs, milestone gates, threat models, tests before shipping
